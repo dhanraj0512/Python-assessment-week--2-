@@ -1,0 +1,5 @@
+Datetime,City,Temp(C),Wind(m/s),Humidity(%),Summary
+2025-02-20 12:00:00,London,8.5,5.2,70,Cold
+2025-02-20 12:00:00,New York,3.1,12.0,65,Cold | High wind alert!
+2025-02-20 12:00:00,Tokyo,15.2,3.5,82,Mild | Humid conditions!
+2025-02-20 12:00:00,Sydney,28.0,4.0,55,Hot
